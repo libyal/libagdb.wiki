@@ -1,1 +1,15 @@
-Welcome to the libagdb wiki!
+Library and tools to access the SuperFetch database format.
+
+**Note that this project currently only focuses on the analysis of the format.**
+
+Project information:
+* Status: experimental
+* Licence: LGPLv3+
+
+Planned:
+* Finish library
+
+For more information see:
+* [How to build from source](https://github.com/libyal/libagdb/wiki/Building)
+* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSWFFkSTBOUHdjOVU/)
+
