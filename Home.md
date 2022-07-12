@@ -15,5 +15,5 @@ For more information see:
 
 * [How to build from source](https://github.com/libyal/libagdb/wiki/Building)
 * [Downloads](https://github.com/libyal/libagdb/releases)
-* [Documentation](https://github.com/libyal/libagdb/tree/master/documentation)
+* [Documentation](https://github.com/libyal/libagdb/tree/main/documentation)
 
